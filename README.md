@@ -15,7 +15,7 @@
 <tr><th colspan="3"> <img src="https://www.redoton.com/favicon.ico" height="20px" alt="Digital Resistance"> Digital Resistance 3</th></tr>
     <tr>
      <td>
-        <img src="https://femboyvpn.connecto.lol/site-icon.png" height="20px" alt="[RIP]femboyvpn">
+        <img src="https://femboyvpn.connecto.click/site-icon.png" height="20px" alt="[RIP]femboyvpn">
         <a href="https://github.com/l0v3m0n3y/femboyvpn" target="_blank"> femboyvpn </a>
       </td>
      <td>
