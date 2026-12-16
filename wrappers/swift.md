@@ -305,7 +305,7 @@
         <a href="https://github.com/l0v3m0n3y/dumabingo" target="_blank"> dumabingo </a>
       </td>
      <td>
-        <img src="https://femboyvpn.connecto.lol/site-icon.png" height="20px" alt="[RIP]femboyvpn">
+        <img src="https://femboyvpn.connecto.click/site-icon.png" height="20px" alt="[RIP]femboyvpn">
         <a href="https://github.com/l0v3m0n3y/femboyvpn" target="_blank"> femboyvpn </a>
       </td>
        <td>
