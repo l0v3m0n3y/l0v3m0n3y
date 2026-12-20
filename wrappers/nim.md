@@ -231,8 +231,8 @@
         <a href="https://github.com/l0v3m0n3y/blinkmailnow" target="_blank"> blinkmailnow </a>
     </td>
     <td>
-        <img src="https://images.sftcdn.net/images/t_favicon-v2/p/5a82b137-2110-4e6e-9ba1-47a236fba0cc/2885760818/temp-mail-expressmail-logo" height="20px" alt="[RIP]expressmail" >
-        <a href="https://github.com/l0v3m0n3y/expressmail" target="_blank"> expressmail </a>
+        <img src="https://www.google.com/s2/favicons?domain=ilovetempmail.com&sz=20" height="20px" alt="[RIP]ilovetempmail" >
+        <a href="https://github.com/l0v3m0n3y/ilovetempmail" target="_blank"> ilovetempmail </a>
     </td>
 </tr>
 <tr>
