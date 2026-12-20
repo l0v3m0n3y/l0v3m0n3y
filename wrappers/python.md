@@ -4,57 +4,57 @@
     <tr> <th colspan="5">Python - 65</th> </tr>
     <tr>
       <td>
-        <img src="https://whoer.net/favicon.ico" height="20px" alt="[RIP]whoer" >
+        <img src="https://www.google.com/s2/favicons?domain=whoer.net&sz=20" height="20px" alt="[RIP]whoer" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/whoer" target="_blank"> whoer </a>
       </td>
       <td>
-        <img src="https://fucking-great-advice.ru/favicon.ico" height="20px" alt="[RIP]asyncadvice" >
+        <img src="https://www.google.com/s2/favicons?domain=fucking-great-advice.ru&sz=20" height="20px" alt="[RIP]asyncadvice" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/asyncadvice" target="_blank"> asyncadvice </a>
       </td>
       <td>
-        <img src="https://private-user-images.githubusercontent.com/94906343/297331774-932155a4-f5e7-477f-a8b1-d7a05d5fe40c.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE0Mzc2MjcsIm5iZiI6MTc2MTQzNzMyNywicGF0aCI6Ii85NDkwNjM0My8yOTczMzE3NzQtOTMyMTU1YTQtZjVlNy00NzdmLWE4YjEtZDdhMDVkNWZlNDBjLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDI2VDAwMDg0N1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWFlNTMwNTIwZTA2YWVmNmRhZmUxODcyYTRkODIyMDA1YTU5MjA3NjQwZDEyODA1ZWJmMTgxMTE1NDUzZjRmZWQmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.dfZLbJ_NV3azs0TwFHZMAoUDcKH8av3UsveuO7FC-GA" height="20px" alt="[RIP]AsyncSecMail" >
+        <img src="https://www.google.com/s2/favicons?domain=1secmail.com&sz=20" height="20px" alt="[RIP]AsyncSecMail" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/AsyncSecMail" target="_blank"> AsyncSecMail </a>
       </td>
       <td>
-        <img src="https://freevpnplanet.com/wp-content/themes/planetvpn/assets/favicons/favicon.svg" height="20px" alt="[RIP]Planet_vpn" >
+        <img src="https://www.google.com/s2/favicons?domain=freevpnplanet.com&sz=20" height="20px" alt="[RIP]Planet_vpn" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Planet_vpn" target="_blank"> Planet_vpn </a>
       </td>
       <td>
-        <img src="https://ok.ru/favicon.ico" height="20px" alt="[RIP]OkMusic" >
+        <img src="https://www.google.com/s2/favicons?domain=ok.ru&sz=20" height="20px" alt="[RIP]OkMusic" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/OkMusic" target="_blank"> OkMusic </a>
       </td>
     </tr>
       <td>
-        <img src="https://private-user-images.githubusercontent.com/94906343/290986404-c057b187-2821-4bf5-9305-c466065e2686.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE0MzYzNjIsIm5iZiI6MTc2MTQzNjA2MiwicGF0aCI6Ii85NDkwNjM0My8yOTA5ODY0MDQtYzA1N2IxODctMjgyMS00YmY1LTkzMDUtYzQ2NjA2NWUyNjg2LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMjUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDI1VDIzNDc0MlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTBmYTAwOGRjZDQ4NWJhMjBiMDBiZDQ3NjE0ZmE4YjkxNTQzM2YwNjNhZWU5Y2Q1Mzc4M2U1M2M0MjY3ZTA2MWUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.RRoVvGEkP9TOnM5nd7zQ2zLmHYg-OfqCm4b-Qu9zL1A" height="20px" alt="[RIP]asyncNewmanga" >
+        <img src="https://www.google.com/s2/favicons?domain=newmanga.org&sz=20" height="20px" alt="[RIP]asyncNewmanga" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/asyncNewmanga" target="_blank"> asyncNewmanga </a>
       </td>
       <td>
-        <img src="https://start.ru/favicon.ico" height="20px" alt="[RIP]asyncStart" >
+        <img src="https://www.google.com/s2/favicons?domain=start.ru&sz=20" height="20px" alt="[RIP]asyncStart" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/asyncStart" target="_blank"> asyncStart </a>
       </td>
       <td>
-        <img src="https://private-user-images.githubusercontent.com/94906343/291067044-8b488ef6-5f77-46c5-b95a-29c17e076c32.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE0Mzc1NzQsIm5iZiI6MTc2MTQzNzI3NCwicGF0aCI6Ii85NDkwNjM0My8yOTEwNjcwNDQtOGI0ODhlZjYtNWY3Ny00NmM1LWI5NWEtMjljMTdlMDc2YzMyLmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDI2VDAwMDc1NFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTdkMzdiYzBkMmFlMzNkZWJmYThjNjkxOTcyYWM1NmFkMzM5MDE3ZTIzMjM2MGFiOGUyNTRlNTk3OGIzNjQ3ZjImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.kQBJDqs8aLMTN-ic9kZGV6eCfmS7l22pIYdkQY9RHbE" height="20px" alt="[RIP]asyncanitype" >
+        <img src="https://www.google.com/s2/favicons?domain=anitype.fun&sz=20" height="20px" alt="[RIP]asyncanitype" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/asyncanitype" target="_blank"> asyncanitype </a>
       </td>
       <td>
-        <img src="https://private-user-images.githubusercontent.com/94906343/293580517-7fe07e64-2749-443e-b5da-8f93c1287567.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE0Mzc0NzQsIm5iZiI6MTc2MTQzNzE3NCwicGF0aCI6Ii85NDkwNjM0My8yOTM1ODA1MTctN2ZlMDdlNjQtMjc0OS00NDNlLWI1ZGEtOGY5M2MxMjg3NTY3LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDI2VDAwMDYxNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTEwZWE4ODM5NzY3ODJmNmY5OWViYTkxYmJhN2Y5YzMyZTc3NmQyNzFiOTc0MDc2NGEzMGJlNzRiN2VlNzc5YjgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.bPgIjaR901hfynn6Wh7b4kXSp9KVaFMNC1-T1WOMzLQ" height="20px" alt="[RIP]async_trendymanga" >
+        <img src="https://www.google.com/s2/favicons?domain=trendymanga.com&sz=20" height="20px" alt="[RIP]async_trendymanga" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/async_trendymanga" target="_blank"> async_trendymanga </a>
       </td>
       <td>
-        <img src="https://megapdd.ru/img/favicon.png" height="20px" alt="[RIP]megapdd" >
+        <img src="https://www.google.com/s2/favicons?domain=megapdd.ru&sz=20" height="20px" alt="[RIP]megapdd" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/megapdd" target="_blank"> megapdd </a>
       </td>
     <tr>
       <td>
-        <img src="https://temp-mail.io/favicon.ico" height="20px" alt="[RIP]async_mail" >
+        <img src="https://www.google.com/s2/favicons?domain=temp-mail.io&sz=20" height="20px" alt="[RIP]async_mail" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/async_mail" target="_blank"> async_mail </a>
       </td>
       <td>
-        <img src="https://imageeditor.ai/static/images/favicon.png" height="20px" alt="[RIP]imageeditor" >
+        <img src="https://www.google.com/s2/favicons?domain=imageeditor.ai&sz=20" height="20px" alt="[RIP]imageeditor" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/imageeditor" target="_blank"> imageeditor </a>
       </td>
       <td>
-        <img src="https://www.litres.ru/favicon.ico" height="20px" alt="[RIP]litres" >
+        <img src="https://www.google.com/s2/favicons?domain=www.litres.ru&sz=20" height="20px" alt="[RIP]litres" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/litres" target="_blank"> litres </a>
       </td>
       <td>
@@ -62,17 +62,17 @@
         <a href="https://github.com/l0v3m0n3y/random_onl" target="_blank"> random_onl </a>
       </td>
       <td>
-        <img src="https://private-user-images.githubusercontent.com/94906343/294597853-963aa215-a175-42a7-9591-f8030fff01f4.svg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE0Mzc3NzMsIm5iZiI6MTc2MTQzNzQ3MywicGF0aCI6Ii85NDkwNjM0My8yOTQ1OTc4NTMtOTYzYWEyMTUtYTE3NS00MmE3LTk1OTEtZjgwMzBmZmYwMWY0LnN2Zz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDI2VDAwMTExM1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTZiZjQ3OGE2MzA5ZTMxYjY1ZWVlZmJmMjNkNDcyOGQyYWI1YTdhZmU3N2E3ZDY5NmU0MTlmZmZlZmYyMThiNWYmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.89ozszB1nooQ6n8z18jrAKLMEF8nykvZP61slw4BDLw" height="20px" alt="[RIP]Nuum" >
+        <img src="https://www.google.com/s2/favicons?domain=nuum.ru&sz=20" height="20px" alt="[RIP]Nuum" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Nuum" target="_blank"> Nuum </a>
       </td>
     </tr>
     <tr>
       <td>
-        <img src="https://lucky-random.ru/wp-content/uploads/2021/04/Lucky-Random-1-300x205.png" height="20px" alt="[RIP]lucky_random" >
+        <img src="https://www.google.com/s2/favicons?domain=lucky-random.ru&sz=20" height="20px" alt="[RIP]lucky_random" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/lucky_random" target="_blank"> lucky_random </a>
       </td>
       <td>
-        <img src="https://zaycev.net/favicon.ico" height="20px" alt="[RIP]zaycev" >
+        <img src="https://www.google.com/s2/favicons?domain=zaycev.net&sz=20" height="20px" alt="[RIP]zaycev" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/zaycev" target="_blank"> zaycev </a>
       </td>
       <td>
@@ -80,133 +80,133 @@
         <a href="https://github.com/l0v3m0n3y/fvpvpn" target="_blank"> fvpvpn </a>
       </td>
       <td>
-        <img src="https://onlinegenerator.org/favicon.ico" height="20px" alt="[RIP]onlinegenerator" >
+        <img src="https://www.google.com/s2/favicons?domain=onlinegenerator.org&sz=20" height="20px" alt="[RIP]onlinegenerator" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/onlinegenerator" target="_blank"> onlinegenerator </a>
       </td>
       <td>
-        <img src="https://check-host.net/checkhost-favicon.png" height="20px" alt="[RIP]check_host" >
+        <img src="https://www.google.com/s2/favicons?domain=check-host.net&sz=20" height="20px" alt="[RIP]check_host" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/check_host" target="_blank"> check_host </a>
       </td>
     </tr>
     <tr>
       <td>
-        <img src="https://private-user-images.githubusercontent.com/94906343/290986404-c057b187-2821-4bf5-9305-c466065e2686.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE0MzYzNjIsIm5iZiI6MTc2MTQzNjA2MiwicGF0aCI6Ii85NDkwNjM0My8yOTA5ODY0MDQtYzA1N2IxODctMjgyMS00YmY1LTkzMDUtYzQ2NjA2NWUyNjg2LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMjUlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDI1VDIzNDc0MlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTBmYTAwOGRjZDQ4NWJhMjBiMDBiZDQ3NjE0ZmE4YjkxNTQzM2YwNjNhZWU5Y2Q1Mzc4M2U1M2M0MjY3ZTA2MWUmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.RRoVvGEkP9TOnM5nd7zQ2zLmHYg-OfqCm4b-Qu9zL1A" height="20px" alt="[RIP]newmanga" >
+        <img src="https://www.google.com/s2/favicons?domain=newmanga.org&sz=20" height="20px" alt="[RIP]newmanga" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/newmanga" target="_blank"> newmanga </a>
       </td>
       <td>
-        <img src="https://www.python.org/static/favicon.ico" height="20px" alt="[RIP]anitype" >
+        <img src="https://www.google.com/s2/favicons?domain=anitype.fun&sz=20" height="20px" alt="[RIP]anitype" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/anitype" target="_blank"> anitype </a>
       </td>
       <td>
-        <img src="https://www.cocktailbuilder.com/img/icons/icon1024x1024.png" height="20px" alt="[RIP]cocktailbuilder" >
+        <img src="https://www.google.com/s2/favicons?domain=www.cocktailbuilder.com&sz=20" height="20px" alt="[RIP]cocktailbuilder" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/cocktailbuilder" target="_blank"> cocktailbuilder </a>
       </td>
       <td>
-        <img src="https://start.ru/favicon.ico" height="20px" alt="[RIP]start" >
+        <img src="https://www.google.com/s2/favicons?domain=start.ru&sz=20" height="20px" alt="[RIP]start" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/start" target="_blank"> start </a>
       </td>
       <td>
-        <img src="https://nucleusvpn.com/favicon.ico" height="20px" alt="[RIP]nucleusvpn" >
+        <img src="https://www.google.com/s2/favicons?domain=nucleusvpn.com&sz=20" height="20px" alt="[RIP]nucleusvpn" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/nucleusvpn" target="_blank"> nucleusvpn </a>
       </td>
     </tr>
     <tr>
       <td>
-        <img src="https://robolatoriya.com/favicon.ico" height="20px" alt="[RIP]robolatoriya" >
+        <img src="https://www.google.com/s2/favicons?domain=robolatoriya.com&sz=20" height="20px" alt="[RIP]robolatoriya" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/robolatoriya" target="_blank"> robolatoriya </a>
       </td>
       <td>
-        <img src="https://lingvolive.com/favicon.ico" height="20px" alt="[RIP]lingvolive" >
+        <img src="https://www.google.com/s2/favicons?domain=lingvolive.com&sz=20" height="20px" alt="[RIP]lingvolive" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/lingvolive" target="_blank"> lingvolive </a>
       <td>
-        <img src="https://1clickvpn.net/favicon.ico" height="20px" alt="[RIP]clickvpn" >
+        <img src="https://www.google.com/s2/favicons?domain=1clickvpn.net&sz=20" height="20px" alt="[RIP]clickvpn" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/clickvpn" target="_blank"> clickvpn </a>
       </td>
       <td>
-        <img src="https://rule34.xxx/favicon.ico" height="20px" alt="[RIP]rule34api" >
+        <img src="https://www.google.com/s2/favicons?domain=rule34.xxx&sz=20" height="20px" alt="[RIP]rule34api" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/rule34api" target="_blank"> rule34api </a>
       </td>
       <td>
-        <img src="https://changenow.io/images/icons/mstile-1-144x144.png" height="20px" alt="[RIP]changenow" >
+        <img src="https://www.google.com/s2/favicons?domain=changenow.io&sz=20" height="20px" alt="[RIP]changenow" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/changenow" target="_blank"> changenow </a>
       </td>
     <tr>
       <td>
-        <img src="https://internxt.com/favicon.ico" height="20px" alt="[RIP]internxt_mail" >
+        <img src="https://www.google.com/s2/favicons?domain=internxt.com&sz=20" height="20px" alt="[RIP]internxt_mail" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/internxt_mail" target="_blank"> internxt_mail </a>
       </td>
       <td>
-        <img src="https://tempmail.lol/favicon.ico" height="20px" alt="[RIP]Tempmail" >
+        <img src="https://www.google.com/s2/favicons?domain=tempmail.lol&sz=20" height="20px" alt="[RIP]Tempmail" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Tempmail" target="_blank"> Tempmail </a>
       </td>
       <td>
-        <img src="https://private-user-images.githubusercontent.com/94906343/293580517-7fe07e64-2749-443e-b5da-8f93c1287567.jpg?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjE0Mzc0NzQsIm5iZiI6MTc2MTQzNzE3NCwicGF0aCI6Ii85NDkwNjM0My8yOTM1ODA1MTctN2ZlMDdlNjQtMjc0OS00NDNlLWI1ZGEtOGY5M2MxMjg3NTY3LmpwZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNTEwMjYlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjUxMDI2VDAwMDYxNFomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTEwZWE4ODM5NzY3ODJmNmY5OWViYTkxYmJhN2Y5YzMyZTc3NmQyNzFiOTc0MDc2NGEzMGJlNzRiN2VlNzc5YjgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.bPgIjaR901hfynn6Wh7b4kXSp9KVaFMNC1-T1WOMzLQ" height="20px" alt="[RIP]trendymanga" >
+        <img src="https://www.google.com/s2/favicons?domain=trendymanga.com&sz=20" height="20px" alt="[RIP]trendymanga" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/trendymanga" target="_blank"> trendymanga </a>
       </td>
       <td>
-        <img src="https://ultragenerator.com/images/favicons/favicon.png" height="20px" alt="[RIP]ultragenerator" >
+        <img src="https://www.google.com/s2/favicons?domain=ultragenerator.com&sz=20" height="20px" alt="[RIP]ultragenerator" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/ultragenerator" target="_blank"> ultragenerator </a>
       </td>
       <td>
-        <img src="https://smtp.bz/favicon.png" height="20px" alt="[RIP]smtp" >
+        <img src="https://www.google.com/s2/favicons?domain=smtp.bz&sz=20" height="20px" alt="[RIP]smtp" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/smtp" target="_blank"> smtp </a>
       </td>
     </tr>
     <tr>
       <td>
-        <img src="https://dmarcly.com/assets/images/favicon.png" height="20px" alt="[RIP]dmarcly" >
+        <img src="https://www.google.com/s2/favicons?domain=dmarcly.com&sz=20" height="20px" alt="[RIP]dmarcly" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/dmarcly" target="_blank"> dmarcly </a>
       </td>
       <td>
-        <img src="https://linkify.me/378x378-square.svg" height="20px" alt="[RIP]linkify" >
+        <img src="https://www.google.com/s2/favicons?domain=linkify.me&sz=20" height="20px" alt="[RIP]linkify" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/linkify" target="_blank"> linkify </a>
       </td>
       <td>
-        <img src="https://longurl.in/favicon.ico" height="20px" alt="[RIP]longurl" >
+        <img src="https://www.google.com/s2/favicons?domain=longurl.in&sz=20" height="20px" alt="[RIP]longurl" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/longurl" target="_blank"> longurl </a>
       </td>
       <td>
-        <img src="https://sitecheck.sucuri.net/favicon.png" height="20px" alt="[RIP]sitecheck" >
+        <img src="https://www.google.com/s2/favicons?domain=sitecheck.sucuri.net&sz=20" height="20px" alt="[RIP]sitecheck" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/sitecheck" target="_blank"> sitecheck </a>
       </td>
       <td>
-        <img src="https://outstanza.com/favicon.ico" height="20px" alt="[RIP]outstanza" >
+        <img src="https://www.google.com/s2/favicons?domain=outstanza.com&sz=20" height="20px" alt="[RIP]outstanza" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/outstanza" target="_blank"> outstanza </a>
       </td>
     </tr>
     <tr>
       <td>
-        <img src="https://free-generator.ru/favicon.ico" height="20px" alt="[RIP]free_generator" >
+        <img src="https://www.google.com/s2/favicons?domain=free-generator.ru&sz=20" height="20px" alt="[RIP]free_generator" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/free_generator" target="_blank"> free_generator </a>
       </td>
       <td>
-        <img src="https://porfirevich.ru/assets/favicon-16x16.png" height="20px" alt="[RIP]porfirevich" >
+        <img src="https://www.google.com/s2/favicons?domain=porfirevich.ru&sz=20" height="20px" alt="[RIP]porfirevich" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/porfirevich" target="_blank"> porfirevich </a>
       </td>
       <td>
-        <img src="https://fucking-great-advice.ru/favicon.ico" height="20px" alt="[RIP]fucking_great_advice" >
+        <img src="https://www.google.com/s2/favicons?domain=fucking-great-advice.ru&sz=20" height="20px" alt="[RIP]fucking_great_advice" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/fucking_great_advice" target="_blank"> fucking_great_advice </a>
       </td>
       <td>
-        <img src="https://detector.tools/favicon.ico" height="20px" alt="[RIP]detector_tools" >
+        <img src="https://www.google.com/s2/favicons?domain=detector.tools&sz=20" height="20px" alt="[RIP]detector_tools" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/detector_tools" target="_blank"> detector_tools </a>
       </td>
       <td>
-        <img src="https://www.tasteatlas.com/favicon.ico" height="20px" alt="[RIP]tasteatlas" >
+        <img src="https://www.google.com/s2/favicons?domain=www.tasteatlas.com&sz=20" height="20px" alt="[RIP]tasteatlas" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/tasteatlas" target="_blank"> tasteatlas </a>
       </td>
     </tr>
     <tr>
       <td>
-        <img src="https://goo-gl.me/uploads/main/ebdfe7335edc910ceec694bd43b90186.png" height="20px" alt="[RIP]Goo_gl" >
+        <img src="https://www.google.com/s2/favicons?domain=goo-gl.me&sz=20" height="20px" alt="[RIP]Goo_gl" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Goo_gl" target="_blank"> Goo_gl </a>
       </td>
       <td>
-        <img src="https://temp-mail.io/open-graph.png" height="20px" alt="[RIP]temp_mail" >
+        <img src="https://www.google.com/s2/favicons?domain=temp-mail.io&sz=20" height="20px" alt="[RIP]temp_mail" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/temp_mail" target="_blank"> temp_mail </a>
       </td>
       <td>
-        <img src="https://telegra.ph/images/logo.png" height="20px" alt="[RIP]telegraph" >
+        <img src="https://www.google.com/s2/favicons?domain=telegra.ph&sz=20" height="20px" alt="[RIP]telegraph" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/telegraph" target="_blank"> telegraph </a>
       </td>
       <td>
@@ -214,51 +214,51 @@
         <a href="https://github.com/l0v3m0n3y/carbondate" target="_blank"> carbondate </a>
       </td>
       <td>
-        <img src="https://web-static.archive.org/_static/images/archive.ico" height="20px" alt="[RIP]wayback" >
+        <img src="https://www.google.com/s2/favicons?domain=web-static.archive.org&sz=20" height="20px" alt="[RIP]wayback" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/wayback" target="_blank"> wayback </a>
       </td>
     </tr>
     <tr>
       <td>
-        <img src="https://www.python.org/static/favicon.ico" height="20px" alt="[RIP]textbelt" >
+        <img src="https://www.google.com/s2/favicons?domain=textbelt.com&sz=20" height="20px" alt="[RIP]textbelt" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/textbelt" target="_blank"> textbelt </a>
       </td>
       <td>
-        <img src="https://topsmm.ru/img/cube.png" height="20px" alt="[RIP]topsmm" >
+        <img src="https://www.google.com/s2/favicons?domain=topsmm.ru&sz=20" height="20px" alt="[RIP]topsmm" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/topsmm" target="_blank"> topsmm </a>
       </td>
       <td>
-        <img src="https://catfact.ninja/docs/asset/favicon-16x16.png?v=f0ae831196d55d8f4115b6c5e8ec5384" height="20px" alt="[RIP]catfact" >
+        <img src="https://www.google.com/s2/favicons?domain=catfact.ninja&sz=20" height="20px" alt="[RIP]catfact" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/catfact" target="_blank"> catfact </a>
       </td>
       <td>
-        <img src="https://randomdatatools.ru/favicon.ico" height="20px" alt="[RIP]randomdatatools" >
+        <img src="https://www.google.com/s2/favicons?domain=randomdatatools.ru&sz=20" height="20px" alt="[RIP]randomdatatools" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/randomdatatools" target="_blank"> randomdatatools </a>
       </td>
       <td>
-        <img src="https://www.python.org/static/favicon.ico" height="20px" alt="[RIP]ipwhois" >
+        <img src="https://www.google.com/s2/favicons?domain=ipwhois.io&sz=20" height="20px" alt="[RIP]ipwhois" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/ipwhois" target="_blank"> ipwhois </a>
       </td>
     </tr>
     <tr>
       <td>
-        <img src="https://htmlweb.ru/images/og-image/index.jpg" height="20px" alt="[RIP]htmlweb" >
+        <img src="https://www.google.com/s2/favicons?domain=htmlweb.ru&sz=20" height="20px" alt="[RIP]htmlweb" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/htmlweb" target="_blank"> htmlweb </a>
       </td>
       <td>
-        <img src="https://yastatic.net/s3/clicker/_/favicon.ico" height="20px" alt="[RIP]clck" >
+        <img src="https://www.google.com/s2/favicons?domain=clck.ru&sz=20" height="20px" alt="[RIP]clck" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/clck" target="_blank"> clck </a>
       </td>
       <td>
-        <img src="https://cataas.com/cat?width=32&height=32" height="20px" alt="[RIP]cataas" >
+        <img src="https://www.google.com/s2/favicons?domain=cataas.com&sz=20" height="20px" alt="[RIP]cataas" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/cataas" target="_blank"> cataas </a>
       </td>
       <td>
-        <img src="https://smsak.org/zeropoint_favicon.png" height="20px" alt="[RIP]sms-acktiwator" >
+        <img src="https://www.google.com/s2/favicons?domain=smsak.org&sz=20" height="20px" alt="[RIP]sms-acktiwator" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/sms-acktiwator" target="_blank"> sms-acktiwator </a>
       </td>
       <td>
-        <img src="https://static.unshorten.me/images/unshorten.png" height="20px" alt="[RIP]unshorten" >
+        <img src="https://www.google.com/s2/favicons?domain=static.unshorten.me&sz=20" height="20px" alt="[RIP]unshorten" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/unshorten" target="_blank"> unshorten </a>
       </td>
     </tr>

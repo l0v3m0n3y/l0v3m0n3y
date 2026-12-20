@@ -7,255 +7,255 @@
         <a href="https://github.com/l0v3m0n3y/CivicAPI" target="_blank"> CivicAPI </a>
     </td>
     <td>
-        <img src="https://www.purgomalum.com/favicon.ico" height="20px" alt="[RIP]purgomalum" >
+        <img src="https://www.google.com/s2/favicons?domain=www.purgomalum.com&sz=20" height="20px" alt="[RIP]purgomalum" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Purgomalum" target="_blank"> Purgomalum </a>
     </td>
     <td>
-        <img src="https://screenshotof.com/favicon.ico" height="20px" alt="[RIP]Screenshotof" >
+        <img src="https://www.google.com/s2/favicons?domain=screenshotof.com&sz=20" height="20px" alt="[RIP]Screenshotof" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Screenshotof" target="_blank"> Screenshotof </a>
     </td>
     <td>
-        <img src="https://static.tvmaze.com/images/favico/favicon.ico" height="20px" alt="[RIP]Tvmaze" >
+        <img src="https://www.google.com/s2/favicons?domain=tvmaze.com&sz=20" height="20px" alt="[RIP]Tvmaze" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Tvmaze" target="_blank"> Tvmaze </a>
     </td>
     <td>
-        <img src="https://jsph.pl/static/favicon.png" height="20px" alt="[RIP]Uselessfacts" >
+        <img src="https://www.google.com/s2/favicons?domain=jsph.pl&sz=20" height="20px" alt="[RIP]Uselessfacts" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Uselessfacts" target="_blank"> Uselessfacts </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://vdraw.ai/favicon.ico" height="20px" alt="[RIP]Vdraw" >
+        <img src="https://www.google.com/s2/favicons?domain=vdraw.ai&sz=20" height="20px" alt="[RIP]Vdraw" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Vdraw" target="_blank"> Vdraw </a>
     </td>
     <td>
-        <img src="https://www.hopperhq.com/favicon.ico" height="20px" alt="[RIP]Hopperhq" >
+        <img src="https://www.google.com/s2/favicons?domain=www.hopperhq.com&sz=20" height="20px" alt="[RIP]Hopperhq" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Hopperhq" target="_blank"> Hopperhq </a>
     </td>
     <td>
-        <img src="https://randommer.io/favicon.ico" height="20px" alt="[RIP]Randommer" >
+        <img src="https://www.google.com/s2/favicons?domain=randommer.io&sz=20" height="20px" alt="[RIP]Randommer" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Randommer" target="_blank"> Randommer </a>
     </td>
     <td>
-        <img src="https://whoa.onrender.com/favicon.ico" height="20px" alt="[RIP]Keanuwhoa" >
+        <img src="https://www.google.com/s2/favicons?domain=whoa.onrender.com&sz=20" height="20px" alt="[RIP]Keanuwhoa" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Keanuwhoa" target="_blank"> Keanuwhoa </a>
     </td>
     <td>
-        <img src="https://owen-wilson-wow-api.onrender.com/favicon.ico" height="20px" alt="[RIP]OwenWilsonwow" >
+        <img src="https://www.google.com/s2/favicons?domain=owen-wilson-wow-api.onrender.com&sz=20" height="20px" alt="[RIP]OwenWilsonwow" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/OwenWilsonwow" target="_blank"> OwenWilsonwow </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://randomall.ru/favicon.ico" height="20px" alt="[RIP]Randomall" >
+        <img src="https://www.google.com/s2/favicons?domain=randomall.ru&sz=20" height="20px" alt="[RIP]Randomall" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Randomall" target="_blank"> Randomall </a>
     </td>
     <td>
-        <img src="https://dnd.su/favicon.ico" height="20px" alt="[RIP]Dnd" >
+        <img src="https://www.google.com/s2/favicons?domain=dnd.su&sz=20" height="20px" alt="[RIP]Dnd" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Dnd" target="_blank"> Dnd </a>
     </td>
     <td>
-        <img src="https://charbox.org/favicon.png" height="20px" alt="[RIP]Charbox" >
+        <img src="https://www.google.com/s2/favicons?domain=charbox.org&sz=20" height="20px" alt="[RIP]Charbox" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Charbox" target="_blank"> Charbox </a>
     </td>
     <td>
-        <img src="https://dash.valorant-api.com/favicon.ico" height="20px" alt="[RIP]Valorantapi" >
+        <img src="https://www.google.com/s2/favicons?domain=dash.valorant-api.com&sz=20" height="20px" alt="[RIP]Valorantapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Valorantapi" target="_blank"> Valorantapi </a>
     </td>
     <td>
-        <img src="https://rickandmortyapi.com/icons/icon-512x512.png" height="20px" alt="[RIP]Rickandmortyapi" >
+        <img src="https://www.google.com/s2/favicons?domain=rickandmortyapi.com&sz=20" height="20px" alt="[RIP]Rickandmortyapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Rickandmortyapi" target="_blank"> Rickandmortyapi </a>
     </td>
 <tr>
     <td>
-        <img src="https://postcodes.io/img/favicon.ico" height="20px" alt="[RIP]Postcodes" >
+        <img src="https://www.google.com/s2/favicons?domain=postcodes.io&sz=20" height="20px" alt="[RIP]Postcodes" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Postcodes" target="_blank"> Postcodes
         </a>
     </td>
     <td>
-        <img src="https://swapi.dev/static/favicon.ico" height="20px" alt="[RIP]Swapi" >
+        <img src="https://www.google.com/s2/favicons?domain=swapi.dev&sz=20" height="20px" alt="[RIP]Swapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Swapi" target="_blank"> Swapi </a>
     </td>
     <td>
-        <img src="https://pokeapi.co/pokeapi_192_square.png" height="20px" alt="[RIP]Pokeapi" >
+        <img src="https://www.google.com/s2/favicons?domain=pokeapi.co&sz=20" height="20px" alt="[RIP]Pokeapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Pokeapi" target="_blank"> Pokeapi </a>
     </td>
     <td>
-        <img src="https://slftool.github.io/icon.png" height="20px" alt="[RIP]Slftool" >
+        <img src="https://www.google.com/s2/favicons?domain=slftool.github.io&sz=20" height="20px" alt="[RIP]Slftool" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Slftool" target="_blank"> Slftool </a>
     </td>
     <td>
-        <img src="https://lurkmore.media/favicon.ico" height="20px" alt="[RIP]Lurkmore" >
+        <img src="https://www.google.com/s2/favicons?domain=lurkmore.media&sz=20" height="20px" alt="[RIP]Lurkmore" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Lurkmore" target="_blank"> Lurkmore </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://coffee.alexflipnote.dev/assets/profile.png" height="20px" alt="[RIP]Coffeeapi" >
+        <img src="https://www.google.com/s2/favicons?domain=coffee.alexflipnote.dev&sz=20" height="20px" alt="[RIP]Coffeeapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Coffeeapi" target="_blank"> Coffeeapi
         </a>
     </td>
     <td>
-        <img src="https://www.football-data.org/assets/favicons/apple-icon-180x180.png" height="20px" alt="[RIP]Footballdataapi" >
+        <img src="https://www.google.com/s2/favicons?domain=www.football-data.org&sz=20" height="20px" alt="[RIP]Footballdataapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Footballdataapi" target="_blank"> Footballdataapi </a>
     </td>
     <td>
-        <img src="https://neolurk.org/favicon.ico" height="20px" alt="[RIP]Neolurk" >
+        <img src="https://www.google.com/s2/favicons?domain=neolurk.org&sz=20" height="20px" alt="[RIP]Neolurk" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Neolurk" target="_blank"> Neolurk </a>
     </td>
     <td>
-        <img src="https://hp-api.onrender.com/images/Favicons/icons8-harry-potter-papercut-180.png" height="20px" alt="[RIP]Hpapi" >
+        <img src="https://www.google.com/s2/favicons?domain=hp-api.onrender.com&sz=20" height="20px" alt="[RIP]Hpapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Hpapi" target="_blank"> Hpapi </a>
     </td>
     <td>
-        <img src="https://grokipedia.com/favicon.ico" height="20px" alt="[RIP]Grokipedia" >
+        <img src="https://www.google.com/s2/favicons?domain=grokipedia.com&sz=20" height="20px" alt="[RIP]Grokipedia" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Grokipedia" target="_blank"> Grokipedia </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://evilinsult.com/img/common/EIG_for_Pure.png" height="20px" alt="[RIP]Evilinsult">
+        <img src="https://www.google.com/s2/favicons?domain=evilinsult.com&sz=20" height="20px" alt="[RIP]Evilinsult" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Evilinsult" target="_blank"> Evilinsult
         </a>
     </td>
     <td>
-        <img src="https://gameofthronesquotes.xyz/img/android-icon-192x192.png" height="20px" alt="[RIP]Gameofthronesquotes">
+        <img src="https://www.google.com/s2/favicons?domain=gameofthronesquotes.xyz&sz=20" height="20px" alt="[RIP]Gameofthronesquotes" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Gameofthronesquotes" target="_blank"> Gameofthronesquotes </a>
     </td>
     <td>
-        <img src="https://www.attackontitanapi.com/favicon.ico" height="20px" alt="[RIP]Attackontitanapi">
+        <img src="https://www.google.com/s2/favicons?domain=www.attackontitanapi.com&sz=20" height="20px" alt="[RIP]Attackontitanapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Attackontitanapi" target="_blank"> Attackontitanapi </a>
     </td>
     <td>
-        <img src="https://perl.is/favicon.ico" height="20px" alt="[RIP]Perlis">
+        <img src="https://www.google.com/s2/favicons?domain=perl.is&sz=20" height="20px" alt="[RIP]Perlis" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Perlis" target="_blank"> Perlis </a>
     </td>
     <td>
-        <img src="https://www.nobelprize.org/favicon.ico" height="20px" alt="[RIP]Nobelprize">
+        <img src="https://www.google.com/s2/favicons?domain=www.nobelprize.org&sz=20" height="20px" alt="[RIP]Nobelprize" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Nobelprize" target="_blank"> Nobelprize </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://jikan.moe/favicon/favicon.ico" height="20px" alt="[RIP]Jikan">
+        <img src="https://www.google.com/s2/favicons?domain=jikan.moe&sz=20" height="20px" alt="[RIP]Jikan" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Jikan" target="_blank"> Jikan </a>
     </td>
     <td>
-        <img src="https://yesno.wtf/assets/favicons/favicon-196x196-d7156a060e23907ce2dce339a7fef7df.png" height="20px" alt="[RIP]Yesno">
+        <img src="https://www.google.com/s2/favicons?domain=yesno.wtf&sz=20" height="20px" alt="[RIP]Yesno" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Yesno" target="_blank"> Yesno </a>
     </td>
     <td>
-        <img src="https://docs.nekos.best/favicon.svg" height="20px" alt="[RIP]Nekos">
+        <img src="https://www.google.com/s2/favicons?domain=docs.nekos.best&sz=20" height="20px" alt="[RIP]Nekos" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Nekos" target="_blank"> Nekos </a>
     </td>
     <td>
-        <img src="https://web.dragonball-api.com/icons/android-icon-192x192.png" height="20px" alt="[RIP]Dragonballapi">
+        <img src="https://www.google.com/s2/favicons?domain=web.dragonball-api.com&sz=20" height="20px" alt="[RIP]Dragonballapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Dragonballapi" target="_blank"> Dragonballapi </a>
     </td>
     <td>
-        <img src="https://breakingbadquotes.xyz/img/android-icon-192x192.png" height="20px" alt="[RIP]Breakingbadquotes">
+        <img src="https://www.google.com/s2/favicons?domain=breakingbadquotes.xyz&sz=20" height="20px" alt="[RIP]Breakingbadquotes" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Breakingbadquotes" target="_blank"> Breakingbadquotes </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://opentdb.com/images/logo.png" height="20px" alt="[RIP]Opentdb">
+        <img src="https://www.google.com/s2/favicons?domain=opentdb.com&sz=20" height="20px" alt="[RIP]Opentdb" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Opentdb" target="_blank"> Opentdb </a>
     </td>
     <td>
-        <img src="https://elonmu.sh/favicon.ico" height="20px" alt="[RIP]Elonmush">
+        <img src="https://www.google.com/s2/favicons?domain=elonmu.sh&sz=20" height="20px" alt="[RIP]Elonmush" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Elonmush" target="_blank"> Elonmush </a>
     </td>
     <td>
-        <img src="https://api-onepiece.com/build/img/favicon.ico" height="20px" alt="[RIP]Apionepiece">
+        <img src="https://www.google.com/s2/favicons?domain=api-onepiece.com&sz=20" height="20px" alt="[RIP]Apionepiece" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Apionepiece" target="_blank"> Apionepiece </a>
     </td>
     <td>
-        <img src="https://luciferquotes.shadowdev.xyz/images/favicon.png" height="20px" alt="[RIP]Luciferquotes">
+        <img src="https://www.google.com/s2/favicons?domain=luciferquotes.shadowdev.xyz&sz=20" height="20px" alt="[RIP]Luciferquotes" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Luciferquotes" target="_blank"> Luciferquotes </a>
     </td>
     <td>
-        <img src="https://finalspaceapi.com/img/logo.png" height="20px" alt="[RIP]Finalspaceapi">
+        <img src="https://www.google.com/s2/favicons?domain=finalspaceapi.com&sz=20" height="20px" alt="[RIP]Finalspaceapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Finalspaceapi" target="_blank"> Finalspaceapi </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://thesimpsonsapi.com/hero.webp" height="20px" alt="[RIP]Thesimpsonsapi">
+        <img src="https://www.google.com/s2/favicons?domain=thesimpsonsapi.com&sz=20" height="20px" alt="[RIP]Thesimpsonsapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Thesimpsonsapi" target="_blank"> Thesimpsonsapi </a>
     </td>
     <td>
-        <img src="https://disneyapi.dev/favicon-32x32.png" height="20px" alt="[RIP]Disneyapi">
+        <img src="https://www.google.com/s2/favicons?domain=disneyapi.dev&sz=20" height="20px" alt="[RIP]Disneyapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Disneyapi" target="_blank"> Disneyapi </a>
     </td>
     <td>
-        <img src="https://lovetik.com/statics/image/favicon-64x64.ico" height="20px" alt="[RIP]Lovetik">
+        <img src="https://www.google.com/s2/favicons?domain=lovetik.com&sz=20" height="20px" alt="[RIP]Lovetik" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Lovetik" target="_blank"> Lovetik </a>
     </td>
     <td>
-        <img src="https://www.demonslayer-api.com/favicon.ico" height="20px" alt="[RIP]Demonslayerapi">
+        <img src="https://www.google.com/s2/favicons?domain=www.demonslayer-api.com&sz=20" height="20px" alt="[RIP]Demonslayerapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Demonslayerapi" target="_blank"> Demonslayerapi </a>
     </td>
     <td>
-        <img src="https://www.bedrijfsdata.nl/favicons/apple-touch-icon.png" height="20px" alt="[RIP]Bedrijfsdata">
+        <img src="https://www.google.com/s2/favicons?domain=www.bedrijfsdata.nl&sz=20" height="20px" alt="[RIP]Bedrijfsdata" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Bedrijfsdata" target="_blank"> Bedrijfsdata </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://apip.cc/favicon.ico" height="20px" alt="[RIP]Apip">
+        <img src="https://www.google.com/s2/favicons?domain=apip.cc&sz=20" height="20px" alt="[RIP]Apip" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Apip" target="_blank"> Apip </a>
     </td>
     <td>
-        <img src="https://dexpaprika.com/favicon.ico" height="20px" alt="[RIP]Dexpaprika">
+        <img src="https://www.google.com/s2/favicons?domain=dexpaprika.com&sz=20" height="20px" alt="[RIP]Dexpaprika" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Dexpaprika" target="_blank"> Dexpaprika </a>
     </td>
     <td>
-        <img src="https://django-ninja.dev/img/favicon.png" height="20px" alt="[RIP]Vatcomply">
+        <img src="https://www.google.com/s2/favicons?domain=django-ninja.dev&sz=20" height="20px" alt="[RIP]Vatcomply" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Vatcomply" target="_blank"> Vatcomply </a>
     </td>
     <td>
-        <img src="https://www.worldbank.org/content/dam/wbr-redesign/logos/wbg-favicon.png" height="20px" alt="[RIP]Worldbank">
+        <img src="https://www.google.com/s2/favicons?domain=www.worldbank.org&sz=20" height="20px" alt="[RIP]Worldbank" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Worldbank" target="_blank"> Worldbank </a>
     </td>
     <td>
-        <img src="https://www.themealdb.com/favicon.ico" height="20px" alt="[RIP]Themealdb">
+        <img src="https://www.google.com/s2/favicons?domain=www.themealdb.com&sz=20" height="20px" alt="[RIP]Themealdb" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Themealdb" target="_blank"> Themealdb </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://www.fruityvice.com/images/apple-touch-icon.png" height="20px" alt="[RIP]Fruityvice">
+        <img src="https://www.google.com/s2/favicons?domain=www.fruityvice.com&sz=20" height="20px" alt="[RIP]Fruityvice" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Fruityvice" target="_blank"> Fruityvice </a>
     </td>
     <td>
-        <img src="https://jelly-belly-wiki.netlify.app/favicon.ico" height="20px" alt="[RIP]Jellybelly">
+        <img src="https://www.google.com/s2/favicons?domain=jelly-belly-wiki.netlify.app&sz=20" height="20px" alt="[RIP]Jellybelly" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Jellybelly" target="_blank"> Jellybelly </a>
     </td>
     <td>
-        <img src="https://teehee.dev/favicon.ico" height="20px" alt="[RIP]Teehee">
+        <img src="https://www.google.com/s2/favicons?domain=teehee.dev&sz=20" height="20px" alt="[RIP]Teehee" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Teehee" target="_blank"> Teehee </a>
     </td>
     <td>
-        <img src="https://www.gamerpower.com/favicon/apple-touch-icon.png" height="20px" alt="[RIP]Gamerpower">
+        <img src="https://www.google.com/s2/favicons?domain=www.gamerpower.com&sz=20" height="20px" alt="[RIP]Gamerpower" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Gamerpower" target="_blank"> Gamerpower </a>
     </td>
     <td>
-        <img src="https://flyff.com/favicon.ico" height="20px" alt="[RIP]Flyff">
+        <img src="https://www.google.com/s2/favicons?domain=flyff.com&sz=20" height="20px" alt="[RIP]Flyff" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Flyff" target="_blank"> Flyff </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://lrclib.net/favicon.ico" height="20px" alt="[RIP]Lrclib">
+        <img src="https://www.google.com/s2/favicons?domain=lrclib.net&sz=20" height="20px" alt="[RIP]Lrclib" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Lrclib" target="_blank"> Lrclib </a>
     </td>
     <td>
-        <img src="https://dorognoe.ru/assets/logos/dor.svg" height="20px" alt="[RIP]Dorognoe">
+        <img src="https://www.google.com/s2/favicons?domain=dorognoe.ru&sz=20" height="20px" alt="[RIP]Dorognoe" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Dorognoe" target="_blank"> Dorognoe </a>
     </td>
     <td>
-        <img src="https://koreanjson.com/img/apple-touch-icon.png" height="20px" alt="[RIP]Koreanjson">
+        <img src="https://www.google.com/s2/favicons?domain=koreanjson.com&sz=20" height="20px" alt="[RIP]Koreanjson" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Koreanjson" target="_blank"> Koreanjson </a>
     </td>
     <td>
@@ -263,183 +263,183 @@
         <a href="https://github.com/l0v3m0n3y/Abhiapi" target="_blank"> Abhiapi </a>
     </td>
     <td>
-        <img src="https://www.axios.com/favicon.ico" height="20px" alt="[RIP]Axios">
+        <img src="https://www.google.com/s2/favicons?domain=www.axios.com&sz=20" height="20px" alt="[RIP]Axios" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Axios" target="_blank"> Axios </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://images.ygoprodeck.com/images/assets/cropped-applogo_high-1-192x192.png" height="20px" alt="[RIP]Ygoprodeck">
+        <img src="https://www.google.com/s2/favicons?domain=images.ygoprodeck.com&sz=20" height="20px" alt="[RIP]Ygoprodeck" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Ygoprodeck" target="_blank"> Ygoprodeck </a>
     </td>
     <td>
-        <img src="https://www.dnd5eapi.co/public/favicon.ico" height="20px" alt="[RIP]Dnd5eapi">
+        <img src="https://www.google.com/s2/favicons?domain=www.dnd5eapi.co&sz=20" height="20px" alt="[RIP]Dnd5eapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Dnd5eapi" target="_blank"> Dnd5eapi </a>
     </td>
     <td>
-        <img src="https://amiiboapi.com/static/favicon/android-icon-192x192.png" height="20px" alt="[RIP]Amiiboapi">
+        <img src="https://www.google.com/s2/favicons?domain=amiiboapi.com&sz=20" height="20px" alt="[RIP]Amiiboapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Amiiboapi" target="_blank"> Amiiboapi </a>
     </td>
     <td>
-        <img src="https://www.opentopodata.org/assets/images/favicon.png" height="20px" alt="[RIP]Opentopodata">
+        <img src="https://www.google.com/s2/favicons?domain=www.opentopodata.org&sz=20" height="20px" alt="[RIP]Opentopodata" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Opentopodata" target="_blank"> Opentopodata </a>
     </td>
     <td>
-        <img src="https://aisense.no/favicon.ico" height="20px" alt="[RIP]Aisenseapi">
+        <img src="https://www.google.com/s2/favicons?domain=aisense.no&sz=20" height="20px" alt="[RIP]Aisenseapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Aisenseapi" target="_blank"> Aisenseapi </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://www.ip2location.io/favicon.ico" height="20px" alt="[RIP]Ip2location">
+        <img src="https://www.google.com/s2/favicons?domain=www.ip2location.io&sz=20" height="20px" alt="[RIP]Ip2location" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Ip2location" target="_blank"> Ip2location </a>
     </td>
     <td>
-        <img src="https://map.railway-stations.org/images/android-icon-192x192.png" height="20px" alt="[RIP]Railwaystations">
+        <img src="https://www.google.com/s2/favicons?domain=map.railway-stations.org&sz=20" height="20px" alt="[RIP]Railwaystations" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Railwaystations" target="_blank"> Railwaystations </a>
     </td>
     <td>
-        <img src="https://www.getthedata.com/favicon.ico" height="20px" alt="[RIP]Getthedata">
+        <img src="https://www.google.com/s2/favicons?domain=www.getthedata.com&sz=20" height="20px" alt="[RIP]Getthedata" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Getthedata" target="_blank"> Getthedata </a>
     </td>
     <td>
-        <img src="https://www.csdi.gov.hk/favicon.ico" height="20px" alt="[RIP]Geodata_hk">
+        <img src="https://www.google.com/s2/favicons?domain=www.csdi.gov.hk&sz=20" height="20px" alt="[RIP]Geodata_hk" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Geodata_hk" target="_blank"> Geodata_hk </a>
     </td>
     <td>
-        <img src="https://earthquake.usgs.gov/favicon.ico" height="20px" alt="[RIP]Earthquake_usgs">
+        <img src="https://www.google.com/s2/favicons?domain=earthquake.usgs.gov&sz=20" height="20px" alt="[RIP]Earthquake_usgs" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Earthquake_usgs" target="_blank"> Earthquake_usgs </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://viacep.com.br/favicon.ico" height="20px" alt="[RIP]Viacep">
+        <img src="https://www.google.com/s2/favicons?domain=viacep.com.br&sz=20" height="20px" alt="[RIP]Viacep" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Viacep" target="_blank"> Viacep </a>
     </td>
     <td>
-        <img src="https://leakcheck.io/favicon.ico" height="20px" alt="[RIP]Leakcheck">
+        <img src="https://www.google.com/s2/favicons?domain=leakcheck.io&sz=20" height="20px" alt="[RIP]Leakcheck" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Leakcheck" target="_blank"> Leakcheck </a>
     </td>
     <td>
-        <img src="https://disease.sh/assets/img/icon_caw_simple.png" height="20px" alt="[RIP]Disease">
+        <img src="https://www.google.com/s2/favicons?domain=disease.sh&sz=20" height="20px" alt="[RIP]Disease" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Disease" target="_blank"> Disease </a>
     </td>
     <td>
-        <img src="https://data.bs.ch/favicon.ico" height="20px" alt="[RIP]Data_bs">
+        <img src="https://www.google.com/s2/favicons?domain=data.bs.ch&sz=20" height="20px" alt="[RIP]Data_bs" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Data_bs" target="_blank"> Data_bs </a>
     </td>
     <td>
-        <img src="https://freedictionaryapi.com/favicon.ico" height="20px" alt="[RIP]Freedictionaryapi">
+        <img src="https://www.google.com/s2/favicons?domain=freedictionaryapi.com&sz=20" height="20px" alt="[RIP]Freedictionaryapi" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Freedictionaryapi" target="_blank"> Freedictionaryapi </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://cheba-apis.vercel.app/favicon.ico" height="20px" alt="[RIP]Cheba_apis">
+        <img src="https://www.google.com/s2/favicons?domain=cheba-apis.vercel.app&sz=20" height="20px" alt="[RIP]Cheba_apis" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Cheba_apis" target="_blank"> Cheba_apis </a>
     </td>
     <td>
-        <img src="https://npiregistry.cms.hhs.gov/favicon.ico" height="20px" alt="[RIP]Npiregistry">
+        <img src="https://www.google.com/s2/favicons?domain=npiregistry.cms.hhs.gov&sz=20" height="20px" alt="[RIP]Npiregistry" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Npiregistry" target="_blank"> Npiregistry </a>
     </td>
     <td>
-        <img src="https://citybik.es/favicon.ico" height="20px" alt="[RIP]Citybik">
+        <img src="https://www.google.com/s2/favicons?domain=citybik.es&sz=20" height="20px" alt="[RIP]Citybik" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Citybik" target="_blank"> Citybik </a>
     </td>
     <td>
-        <img src="https://irail.be/favicon.ico" height="20px" alt="[RIP]Irail">
+        <img src="https://www.google.com/s2/favicons?domain=irail.be&sz=20" height="20px" alt="[RIP]Irail" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Irail" target="_blank"> Irail </a>
     </td>
     <td>
-        <img src="https://rovers.nebulum.one/favicon.ico" height="20px" alt="[RIP]Nebulum">
+        <img src="https://www.google.com/s2/favicons?domain=rovers.nebulum.one&sz=20" height="20px" alt="[RIP]Nebulum" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Nebulum" target="_blank"> Nebulum </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://therosaryapi.cf/christianity.png" height="20px" alt="[RIP]Rosary">
+        <img src="https://www.google.com/s2/favicons?domain=therosaryapi.cf&sz=20" height="20px" alt="[RIP]Rosary" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Rosary" target="_blank"> Rosary </a>
     </td>
     <td>
-        <img src="https://www.sumo-api.com/favicon.ico" height="20px" alt="[RIP]Sumo_api">
+        <img src="https://www.google.com/s2/favicons?domain=www.sumo-api.com&sz=20" height="20px" alt="[RIP]Sumo_api" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Sumo_api" target="_blank"> Sumo_api </a>
     </td>
     <td>
-        <img src="https://www.nhl.com/assets/icons/fav/nhl/favicon.ico" height="20px" alt="[RIP]NHLAPI">
+        <img src="https://www.google.com/s2/favicons?domain=www.nhl.com&sz=20" height="20px" alt="[RIP]NHLAPI" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/NHLAPI" target="_blank"> NHLAPI </a>
     </td>
     <td>
-        <img src="https://api-colombia.com/assets/logo-dark.svg" height="20px" alt="[RIP]ColombiaAPI">
+        <img src="https://www.google.com/s2/favicons?domain=api-colombia.com&sz=20" height="20px" alt="[RIP]ColombiaAPI" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/ColombiaAPI" target="_blank"> ColombiaAPI </a>
     </td>
     <td>
-        <img src="https://nominatim.org/release-docs/latest/assets/images/favicon.png" height="20px" alt="[RIP]NominatimAPI">
+        <img src="https://www.google.com/s2/favicons?domain=nominatim.org&sz=20" height="20px" alt="[RIP]NominatimAPI" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/NominatimAPI" target="_blank"> NominatimAPI </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://s3-eu-central-1.amazonaws.com/aws-ec2-eu-central-1-opendatasoft-staticfileset/stgallen/favicon?tstamp=159670406125" height="20px" alt="[RIP]OpenDataSoftAPI">
+        <img src="https://www.google.com/s2/favicons?domain=opendatasoft.com&sz=20" height="20px" alt="[RIP]OpenDataSoftAPI" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/OpenDataSoftAPI" target="_blank"> OpenDataSoftAPI </a>
     </td>
     <td>
-        <img src="https://databrowser.opendatahub.com/favicon.ico" height="20px" alt="[RIP]OpenDataHubAPI">
+        <img src="https://www.google.com/s2/favicons?domain=databrowser.opendatahub.com&sz=20" height="20px" alt="[RIP]OpenDataHubAPI" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/OpenDataHubAPI" target="_blank"> OpenDataHubAPI </a>
     </td>
     <td>
-        <img src="https://carbonintensity.org.uk/img/favicon.ico" height="20px" alt="[RIP]CarbonIntensity">
+        <img src="https://www.google.com/s2/favicons?domain=carbonintensity.org.uk&sz=20" height="20px" alt="[RIP]CarbonIntensity" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/CarbonIntensity" target="_blank"> CarbonIntensity </a>
     </td>
     <td>
-        <img src="https://www.refugerestrooms.org/favicon.ico" height="20px" alt="[RIP]RefugeRestrooms">
+        <img src="https://www.google.com/s2/favicons?domain=www.refugerestrooms.org&sz=20" height="20px" alt="[RIP]RefugeRestrooms" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/RefugeRestrooms" target="_blank"> RefugeRestrooms </a>
     </td>
     <td>
-        <img src="https://represent.opennorth.ca/static/img/favicon.ico" height="20px" alt="[RIP]Represent">
+        <img src="https://www.google.com/s2/favicons?domain=represent.opennorth.ca&sz=20" height="20px" alt="[RIP]Represent" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Represent" target="_blank"> Represent </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://kk-advice.koyeb.app/static/icon/icon-192.png" height="20px" alt="[RIP]KKadvice">
+        <img src="https://www.google.com/s2/favicons?domain=kk-advice.koyeb.app&sz=20" height="20px" alt="[RIP]KKadvice" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/KKadvice" target="_blank"> KKadvice </a>
     </td>
     <td>
-        <img src="https://www.remoteok.com/favicon.ico" height="20px" alt="[RIP]Remoteok">
+        <img src="https://www.google.com/s2/favicons?domain=www.remoteok.com&sz=20" height="20px" alt="[RIP]Remoteok" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Remoteok" target="_blank"> Remoteok </a>
     </td>
     <td>
-        <img src="https://buddha-api.com/favicon.ico" height="20px" alt="[RIP]Buddha_api">
+        <img src="https://www.google.com/s2/favicons?domain=buddha-api.com&sz=20" height="20px" alt="[RIP]Buddha_api" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Buddha_api" target="_blank"> Buddha_api </a>
     </td>
     <td>
-        <img src="https://adresse.data.gouv.fr/logo-ban-site.svg" height="20px" alt="[RIP]Adresse">
+        <img src="https://www.google.com/s2/favicons?domain=adresse.data.gouv.fr&sz=20" height="20px" alt="[RIP]Adresse" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Adresse" target="_blank"> Adresse </a>
     </td>
     <td>
-        <img src="https://www.freepublicapis.com/favicon.ico" height="20px" alt="[RIP]Freepublicapis">
+        <img src="https://www.google.com/s2/favicons?domain=www.freepublicapis.com&sz=20" height="20px" alt="[RIP]Freepublicapis" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Freepublicapis" target="_blank"> Freepublicapis </a>
     </td>
 </tr>
 <tr>
     <td>
-        <img src="https://www.tempmails.cc/favicon.ico" height="20px" alt="[RIP]Tempmails">
+        <img src="https://www.google.com/s2/favicons?domain=www.tempmails.cc&sz=20" height="20px" alt="[RIP]Tempmails" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Tempmails" target="_blank"> Tempmails </a>
     </td>
     <td>
-        <img src="https://mail.aitre.cc/favicon.ico" height="20px" alt="[RIP]Mailaitre">
+        <img src="https://www.google.com/s2/favicons?domain=mail.aitre.cc&sz=20" height="20px" alt="[RIP]Mailaitre" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Mailaitre" target="_blank"> Mailaitre </a>
     </td>
     <td>
-        <img src="https://temp-mail.best/favicon.ico" height="20px" alt="[RIP]Temp_mail_best">
+        <img src="https://www.google.com/s2/favicons?domain=temp-mail.best&sz=20" height="20px" alt="[RIP]Temp_mail_best" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Temp_mail_best" target="_blank"> Temp_mail_best </a>
     </td>
     <td>
-        <img src="https://www.rovixcloud.com/favicon.ico" height="20px" alt="[RIP]Rovixcloud">
+        <img src="https://www.google.com/s2/favicons?domain=www.rovixcloud.com&sz=20" height="20px" alt="[RIP]Rovixcloud" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Rovixcloud" target="_blank"> Rovixcloud </a>
     </td>
     <td>
-        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB0pr7YeyoJpexVh8-geKTuHGBPT02QIU1iA&s" height="20px" alt="[RIP]Tempmailla">
+        <img src="https://www.google.com/s2/favicons?domain=tempmail.la&sz=20" height="20px" alt="[RIP]Tempmailla" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Tempmailla" target="_blank"> Tempmailla </a>
     </td>
 </tr>
