@@ -15,11 +15,11 @@
 <tr><th colspan="3"> <img src="https://www.redoton.com/favicon.ico" height="20px" alt="Digital Resistance"> Digital Resistance 3</th></tr>
     <tr>
      <td>
-        <img src="https://femboyvpn.connecto.click/site-icon.png" height="20px" alt="[RIP]femboyvpn">
+        <img src="https://femboyvpn.connecto.click/site-icon.png" height="20px" alt="femboyvpn" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/femboyvpn" target="_blank"> femboyvpn </a>
       </td>
      <td>
-        <img src="https://www.cloudflare.com/favicon.ico" height="20px" alt="warpgen">
+        <img src="https://www.google.com/s2/favicons?domain=cloudflare.com&sz=20" height="20px" alt="warpgen" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/warpgen" target="_blank"> warpgen </a>
       </td>
       <td>
@@ -197,7 +197,7 @@
         <a href="https://github.com/l0v3m0n3y/inboxes" target="_blank"> inboxes </a>
     </td>
     <td>
-        <img src="https://maildax.com/favicon.ico" height="20px" alt="maildax" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
+        <img src="https://www.google.com/s2/favicons?domain=maildax.com&sz=20" height="20px" alt="maildax" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/maildax" target="_blank"> maildax </a>
     </td>
     <td>
@@ -209,7 +209,7 @@
         <a href="https://github.com/l0v3m0n3y/etempmail" target="_blank"> etempmail </a>
     </td>
         <tr> <th colspan="5"><a href='https://github.com/l0v3m0n3y/l0v3m0n3y/blob/main/wrappers/nim.md'>Continue</a></th></tr>
-      <tr> <th colspan="5"><img src="https://isocpp.org/favicon.ico" height="20px" alt="c++">c++ 100</th> </tr>
+      <tr> <th colspan="5"><img src="https://www.google.com/s2/favicons?domain=isocpp.org" height="20px" alt="c++">c++ 100</th> </tr>
 <tr>
     <td>
         <img src="https://cdn.bsky.app/img/avatar/plain/did:plc:iow4c3d6q6jagmsx2wfqmi73/bafkreic2kv6fif6z63kescka4r2on72vpvxzzsdqnovm7rlvajqyt6fsqm" height="20px" alt="CivicAPI" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
@@ -246,11 +246,11 @@
         <a href="https://github.com/l0v3m0n3y/Randommer" target="_blank"> Randommer </a>
     </td>
     <td>
-        <img src="https://whoa.onrender.com/favicon.ico" height="20px" alt="Keanuwhoa" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
+        <img src="https://www.google.com/s2/favicons?domain=whoa.onrender.com&sz=20" height="20px" alt="Keanuwhoa" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/Keanuwhoa" target="_blank"> Keanuwhoa </a>
     </td>
     <td>
-        <img src="https://owen-wilson-wow-api.onrender.com/favicon.ico" height="20px" alt="OwenWilsonwow" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
+        <img src="https://www.google.com/s2/favicons?domain=owen-wilson-wow-api.onrender.com&sz=20" height="20px" alt="OwenWilsonwow" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
         <a href="https://github.com/l0v3m0n3y/OwenWilsonwow" target="_blank"> OwenWilsonwow </a>
     </td>
 </tr>
@@ -279,7 +279,7 @@
       </td>
     <tr>
       <td>
-        <img src="https://www.speedtest.net/favicon.ico" height="20px" alt="waifuim" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">>
+        <img src="https://www.google.com/s2/favicons?domain=waifu.im&sz=20" height="20px" alt="waifuim" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">>
         <a href="https://github.com/l0v3m0n3y/waifuim" target="_blank"> waifuim </a>
       </td>
       <td>
@@ -287,7 +287,7 @@
         <a href="https://github.com/l0v3m0n3y/uto" target="_blank"> uto </a>
       </td>
       <td>
-        <img src="https://www.google.com/s2/favicons?domain=betterstack.com" height="20px" alt="IPQuery" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">>
+        <img src="https://www.google.com/s2/favicons?domain=betterstack.com&sz=20" height="20px" alt="IPQuery" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">>
         <a href="https://github.com/l0v3m0n3y/ipquery" target="_blank"> IPQuery </a>
       </td>
       <td>
