@@ -3,7 +3,7 @@
 <span>**hello ! I'm l0v3m0n3y!**</span>
 **Open Source Developer & API Enthusiast**
 
-<pre><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR54hMOX6zbS4EHyWG2Kyt5cm30NGj51mVb_B7jR3ViQ&s=10" height="10px"> Free Ingria. Putler kaputt <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR54hMOX6zbS4EHyWG2Kyt5cm30NGj51mVb_B7jR3ViQ&s=10" height="10px"></pre>
+<pre>🇺🇸 God bless America 🇺🇸</pre>
 
 <img src="https://skillicons.dev/icons?i=swift,javascript,bash,nim,html,go,markdown,cpp,c,dart,python,rust,perl,fastapi,crystal,lua&perline=4">
 
@@ -12,7 +12,7 @@
 ![](https://shulmanquotes.vercel.app/api/github/l0v3m0n3y/card?nocache=1)
 
 <table align="center">
-<tr><th colspan="3"> <img src="https://www.redoton.com/favicon.ico" height="20px" alt="Digital Resistance"> Digital Resistance 3</th></tr>
+<tr><th colspan="3"> <img src="https://www.google.com/s2/favicons?domain=redoton.com" height="20px" alt="Digital Resistance"> Digital Resistance 3</th></tr>
     <tr>
      <td>
         <img src="https://femboyvpn.connecto.click/site-icon.png" height="20px" alt="femboyvpn" onerror="this.onerror=null;this.src='https://img.icons8.com/ios-filled/50/fa314a/error--v1.png'">
