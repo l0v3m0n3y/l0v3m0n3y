@@ -1,6 +1,6 @@
 # Swift Wrappers & Libraries
 <table>
-     <tr> <th colspan="5">Swift 75</th> </tr>
+     <tr> <th colspan="5">Swift 76</th> </tr>
     <tr>
       <td>
         <img src="https://kmail.pw/favicon.ico" height="20px" alt="[RIP]kmail">
@@ -315,6 +315,11 @@
        <td>
         <img src="https://cpartisans.org/favicon.ico" height="20px" alt="[RIP]rosstatleaks">
         <a href="https://github.com/l0v3m0n3y/rosstatleaks" target="_blank"> rosstatleaks </a>
+      </td>
+  <tr>
+     <td>
+        <img src="https://www.google.com/s2/favicons?domain=rumble.com" height="20px" alt="[RIP]rumble">
+        <a href="https://github.com/l0v3m0n3y/rumble" target="_blank"> rumble </a>
       </td>
 </tr>
 </table>
